@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#071525"><meta name="description" content="PIHU — your independent multilingual AI assistant"><link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="styles.css"><title>PIHU — Personal AI</title>
+</head>
+<body>
+<div class="app-shell">
+<aside class="sidebar" id="sidebar">
+  <div class="brand"><div class="brand-mark">P</div><div><b>PIHU</b><small>PERSONAL INTELLIGENCE</small></div></div>
+  <button class="nav active" data-view="home">⌂ <span>Home</span></button>
+  <button class="nav" data-view="chat">◉ <span>Talk to Pihu</span></button>
+  <button class="nav" data-view="vault">▤ <span>Patwari Knowledge Vault</span></button>
+  <button class="nav" data-view="work">⌘ <span>Work tools</span></button>
+  <button class="nav" data-view="tasks">✓ <span>Tasks & reminders</span></button>
+  <div class="side-bottom"><div class="secure"><span class="dot"></span> Private workspace</div><button class="nav" data-view="settings">⚙ <span>Settings</span></button></div>
+</aside>
+<main class="main">
+<header class="topbar"><button class="menu" id="menu">☰</button><div><span class="eyebrow">YOUR PERSONAL AI COMPANION</span><h1 id="page-title">Good evening, captain.</h1></div><div class="top-actions"><span class="status"><i></i> LOCAL DEMO</span><div class="user-chip">NS</div></div></header>
+<section class="view" id="home-view">
+ <div class="hero">
+  <div class="hero-copy"><span class="pill">✦ PIHU V1 CONCEPT</span><h2>One assistant.<br><em>Every part of your day.</em></h2><p>Punjabi, Hindi and English — your work companion, with a dedicated Patwari knowledge space.</p><button class="primary" data-open="chat">Start a conversation <span>↗</span></button></div>
+  <div class="avatar-wrap"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><img src="assets/pihu-avatar.png" alt="PIHU futuristic assistant avatar"><div class="avatar-tag"><span class="pulse"></span> PIHU IS READY</div></div>
+ </div>
+ <div class="section-head"><div><span class="eyebrow">YOUR WORKSPACE</span><h2>What shall we work on?</h2></div><span class="muted">V1 preview</span></div>
+ <div class="tiles">
+  <button class="tile" data-open="vault"><span class="tile-icon cyan">▤</span><b>Patwari Knowledge Vault</b><small>Revenue notes, rules & imported work chats</small><span class="tile-arrow">↗</span></button>
+  <button class="tile" data-open="work"><span class="tile-icon violet">⌘</span><b>Office document assistant</b><small>PDF, Excel, KML and village maps</small><span class="tile-arrow">↗</span></button>
+  <button class="tile" data-open="tasks"><span class="tile-icon amber">✓</span><b>Tasks & reminders</b><small>Keep your daily work organised</small><span class="tile-arrow">↗</span></button>
+ </div>
+ <div class="privacy-note"><span>◈</span><div><b>Your conversations stay separate.</b><small>Only Patwari-related conversations you explicitly import will be added to Pihu’s work vault.</small></div></div>
+</section>
+<section class="view hidden" id="chat-view"><div class="chat-panel"><div class="chat-intro"><div class="mini-avatar"><img src="assets/pihu-avatar.png" alt="Pihu"></div><div><span class="eyebrow">PIHU • MULTILINGUAL ASSISTANT</span><h2>I'm here, captain.</h2><p>Ask me in Punjabi, Hindi or English.</p></div></div><div class="messages" id="messages"><div class="message pihu-msg">Sat Sri Akal, captain! I'm Pihu. This is my first interface preview. Once the secure AI connection is configured, we can work together here.</div></div><form id="chat-form" class="composer"><input id="chat-input" placeholder="Message Pihu…" autocomplete="off"><button type="button" class="mic" id="mic" title="Voice input">🎙</button><button class="send" aria-label="Send">➤</button></form><small class="demo-hint">Prototype only — replies are local demo responses, not connected to an AI service yet.</small></div></section>
+<section class="view hidden" id="vault-view"><div class="page-card"><span class="eyebrow">WORK MEMORY</span><h2>Patwari Knowledge Vault</h2><p>A separate, searchable knowledge space for your revenue work.</p><div class="vault-grid"><div class="vault-item">📚 <b>Land revenue rules</b><small>Punjab procedures and reference notes</small></div><div class="vault-item">🗺️ <b>Village & khasra work</b><small>Village maps, khasra details and KML projects</small></div><div class="vault-item">💬 <b>Imported ChatGPT work chats</b><small>Only conversations you select and export/import</small></div><div class="vault-item">📁 <b>Office files</b><small>PDF, Excel and supporting documents</small></div></div><div class="callout">Access boundary: Pihu will not automatically read your ChatGPT history. Work conversations must be explicitly exported or selected for import.</div><button class="primary" id="import-info">How to import work conversations <span>↗</span></button><p class="inline-info hidden" id="import-help">When ready, export your ChatGPT data or provide selected Patwari conversation files. We’ll filter and import only the work-related material into this vault.</p></div></section>
+<section class="view hidden" id="work-view"><div class="page-card"><span class="eyebrow">PRODUCTIVITY STUDIO</span><h2>Office document assistant</h2><p>Tools planned for your daily Patwari workflow.</p><div class="vault-grid"><div class="vault-item">📄 <b>PDF assistant</b><small>Read, organise and extract document details</small></div><div class="vault-item">📊 <b>Excel assistant</b><small>Registers, calculations and clean formatting</small></div><div class="vault-item">🌍 <b>KML & maps</b><small>Village boundaries and khasra map workflows</small></div><div class="vault-item">🧾 <b>Revenue notes</b><small>Drafts, checklists and reference material</small></div></div><div class="callout">File processing and map generation will be enabled after the secure backend is connected.</div></div></section>
+<section class="view hidden" id="tasks-view"><div class="page-card"><span class="eyebrow">STAY ON TRACK</span><h2>Tasks & reminders</h2><p>Your personal work organiser.</p><div class="empty-state">✧<b>Your task board is ready</b><small>Task creation and reminders will be enabled in the connected version.</small></div></div></section>
+<section class="view hidden" id="settings-view"><div class="page-card"><span class="eyebrow">PREFERENCES & PRIVACY</span><h2>Settings</h2><div class="setting-row"><div><b>Languages</b><small>Punjabi • Hindi • English</small></div><span class="setting-value">Multilingual</span></div><div class="setting-row"><div><b>Assistant memory</b><small>Independent Pihu memory</small></div><span class="setting-value">Separate</span></div><div class="setting-row"><div><b>ChatGPT history access</b><small>Patwari-related conversations only, when imported</small></div><span class="setting-value">Restricted</span></div><div class="setting-row"><div><b>Voice activation</b><small>Tap-to-talk first; wake word needs native app support</small></div><span class="setting-value">Planned</span></div></div></section>
+<footer>PIHU <span>•</span> Built for your world <span class="footer-right">V1 FRONTEND CONCEPT</span></footer>
+</main></div><script src="app.js"></script></body></html>
